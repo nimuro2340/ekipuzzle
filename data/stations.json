@@ -496929,14 +496929,14 @@
     "kanji": "福井駅停留場",
     "yomi": "ふくいえき",
     "url": "https://ja.wikipedia.org/wiki/福井駅_(福井県)",
-    "subPage": "引っ越し調査中",
+    "subPage": "廃止済",
     "is_excluded": false,
     "exclusion_reason": "",
     "unique_key": "https://ja.wikipedia.org/wiki/福井駅_(福井県)_福井駅停留場",
     "id": 7372,
     "startDay": 0,
-    "endDay": 999999,
-    "missingCount": 13
+    "endDay": 1063,
+    "missingCount": 14
   },
   {
     "pref": "福井県",
