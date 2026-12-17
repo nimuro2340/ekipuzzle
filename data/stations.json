@@ -90701,7 +90701,7 @@
     ],
     "transfer_stations": [],
     "is_abolished_confirmed": false,
-    "overview": "奥羽本線と男鹿線が乗り入れており、奥羽本線を所属線としている。男鹿線は当駅が路線としての起点であるが、同線のすべての列車は奥羽本線経由で秋田駅まで乗り入れる。",
+    "overview": "奥羽本線と男鹿線が乗り入れており、奥羽本線を所属線としている。男鹿線は当駅が路線としての起点であるが、同線のすべての列車は奥羽本線経由で秋田駅まで乗り入れる。秋田方面の始発列車は秋田駅で秋田新幹線の始発列車に接続し、東京駅を20時10分過ぎに出発する最終列車は秋田駅で当駅への最終列車に接続する。",
     "region": [
       "東北地方"
     ],
@@ -91163,7 +91163,7 @@
     ],
     "transfer_stations": [],
     "is_abolished_confirmed": false,
-    "overview": "東海道本線鶴見駅を起点とし京浜工業地帯を通る鶴見線の終着駅である。駅のある扇町地区は四方を運河に囲まれた地区で、化学工場が多く立地する。最盛期に比べれば数は減ったものの、企業が自らの貨物を輸送するために用いる専用線が駅につながっており、扇町駅はJR東日本による旅客営業の他にもJR貨物による貨物営業も行われている。",
+    "overview": "鶴見駅を起点とし京浜工業地帯を通る鶴見線の終着駅である。駅のある扇町地区は四方を運河に囲まれた地区で、化学工場が多く立地する。かつては周辺の企業が自らの貨物を輸送するために用いる専用線が多数接続していたが、現在の貨物取扱は大幅に縮小されている（後述）。",
     "region": [
       "関東地方"
     ],
@@ -289375,7 +289375,6 @@
       "大阪環状線",
       "関西本線",
       "南海本線",
-      "南海高野線",
       "阪堺電気軌道阪堺線"
     ],
     "romaji": "Shin-ImamiyaShin'imamiya",
@@ -289390,14 +289389,6 @@
       {
         "name": "天王寺",
         "link": "https://ja.wikipedia.org/wiki/天王寺駅"
-      },
-      {
-        "name": "なんば",
-        "link": "https://ja.wikipedia.org/wiki/難波駅_(南海)"
-      },
-      {
-        "name": "天下茶屋",
-        "link": "https://ja.wikipedia.org/wiki/天下茶屋駅"
       },
       {
         "name": "今宮戎",
@@ -289476,7 +289467,6 @@
       "大阪環状線",
       "関西本線",
       "南海本線",
-      "南海高野線",
       "阪堺電気軌道阪堺線"
     ],
     "romaji": "Shin-ImamiyaShin'imamiya",
@@ -289491,14 +289481,6 @@
       {
         "name": "天王寺",
         "link": "https://ja.wikipedia.org/wiki/天王寺駅"
-      },
-      {
-        "name": "なんば",
-        "link": "https://ja.wikipedia.org/wiki/難波駅_(南海)"
-      },
-      {
-        "name": "天下茶屋",
-        "link": "https://ja.wikipedia.org/wiki/天下茶屋駅"
       },
       {
         "name": "今宮戎",
@@ -291220,7 +291202,7 @@
         "link": "https://ja.wikipedia.org/wiki/北花田駅"
       },
       {
-        "name": "なかもず",
+        "name": "中百舌鳥",
         "link": "https://ja.wikipedia.org/wiki/中百舌鳥駅"
       }
     ],
@@ -294396,7 +294378,7 @@
         "link": "https://ja.wikipedia.org/wiki/本町駅"
       },
       {
-        "name": "なんば",
+        "name": "難波",
         "link": "https://ja.wikipedia.org/wiki/難波駅_(Osaka_Metro)"
       },
       {
@@ -303737,7 +303719,7 @@
     "open_year": 1900,
     "open_month": 12,
     "open_day": 3,
-    "max_passengers": 7940,
+    "max_passengers": 8472,
     "companies": [
       "西日本旅客鉄道"
     ],
@@ -602962,7 +602944,7 @@
         "link": "https://ja.wikipedia.org/wiki/本町駅"
       },
       {
-        "name": "なんば",
+        "name": "難波",
         "link": "https://ja.wikipedia.org/wiki/難波駅_(Osaka_Metro)"
       }
     ],
