@@ -174024,7 +174024,7 @@
     "prefecture": "山形県",
     "muni_type": "町",
     "name_kanji_len": 3,
-    "name_yomi_len": 5,
+    "name_yomi_len": 0,
     "city_code": "06341-0",
     "corporate_number": "5000020063410",
     "area": 79.54,
@@ -185156,7 +185156,7 @@
     "open_year": 2003,
     "open_month": 8,
     "open_day": 10,
-    "max_passengers": 1158,
+    "max_passengers": 1546,
     "companies": [
       "沖縄都市モノレール"
     ],
@@ -187627,7 +187627,7 @@
     "open_year": 2019,
     "open_month": 10,
     "open_day": 1,
-    "max_passengers": 703,
+    "max_passengers": 1013,
     "companies": [
       "沖縄都市モノレール"
     ],
