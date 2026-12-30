@@ -67184,7 +67184,7 @@
     "open_year": 2000,
     "open_month": 12,
     "open_day": 12,
-    "max_passengers": 56630,
+    "max_passengers": 60116,
     "companies": [
       "東京都交通局"
     ],
@@ -70407,7 +70407,7 @@
     "open_year": 2000,
     "open_month": 12,
     "open_day": 12,
-    "max_passengers": 13686,
+    "max_passengers": 13786,
     "companies": [
       "東京都交通局"
     ],
@@ -70473,7 +70473,7 @@
     "open_year": 2000,
     "open_month": 12,
     "open_day": 12,
-    "max_passengers": 19954,
+    "max_passengers": 20535,
     "companies": [
       "東京都交通局"
     ],
@@ -259747,7 +259747,7 @@
     "open_year": 2002,
     "open_month": 11,
     "open_day": 2,
-    "max_passengers": 34991,
+    "max_passengers": 41886,
     "companies": [
       "東京都交通局",
       "ゆりかもめ"
@@ -267717,7 +267717,7 @@
     "open_year": 1995,
     "open_month": 11,
     "open_day": 1,
-    "max_passengers": 4908,
+    "max_passengers": 4920,
     "companies": [
       "ゆりかもめ"
     ],
@@ -276050,20 +276050,18 @@
     "transfer_stations": [],
     "is_abolished_confirmed": false,
     "overview": "",
-    "region": [
-      "北海道地方"
-    ],
-    "prefecture": "北海道",
-    "muni_type": "町",
-    "name_kanji_len": 2,
-    "name_yomi_len": 4,
-    "city_code": "01520-2",
-    "corporate_number": "8000020015202",
-    "area": 574.1,
-    "population": 1967,
-    "population_density": 3,
+    "region": [],
+    "prefecture": "",
+    "muni_type": "",
+    "name_kanji_len": 0,
+    "name_yomi_len": 0,
+    "city_code": "",
+    "corporate_number": "",
+    "area": null,
+    "population": null,
+    "population_density": null,
     "first_paragraph": "",
-    "postal_code": "098-3207",
+    "postal_code": "",
     "kanji": "下沼駅",
     "yomi": "しもぬま",
     "url": "https://ja.wikipedia.org/wiki/下沼駅",
@@ -417400,7 +417398,7 @@
     "open_year": 2008,
     "open_month": 3,
     "open_day": 30,
-    "max_passengers": 12405,
+    "max_passengers": 12927,
     "companies": [
       "東京都交通局"
     ],
@@ -424711,7 +424709,7 @@
     "open_year": 1997,
     "open_month": 12,
     "open_day": 19,
-    "max_passengers": 32776,
+    "max_passengers": 33297,
     "companies": [
       "東京都交通局"
     ],
